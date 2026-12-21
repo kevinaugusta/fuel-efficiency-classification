@@ -10,8 +10,6 @@ This project classifies vehicle fuel efficiency into four levels (Poor, Average,
 
 The original dataset contains 10,000 trip records and 18 attributes. Seven inputs are used in the model: vehicle type, fuel type, cleaned trip category, distance, trip duration, average speed, and base mileage. The target is `efficiency_band`.
 
-The dataset is not distributed in this repository because its redistribution license has not been confirmed. The notebook requires an authorized copy of `cars_fuel_efficiency.csv` in the repository root. The supplied trained model allows the Streamlit prototype to run without the original CSV.
-
 ## Methodology
 
 1. Inspect data quality, target distribution, descriptive statistics, outliers, and feature relationships.
